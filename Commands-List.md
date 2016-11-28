@@ -17,4 +17,7 @@ Here are some commands proposed. The general PSS command comes to '!pss'.
 !pss alliance (query) - Information about a major alliance. Sponsorship fees apply.
 
 
+!pss ability (query) - Information about abilities as queries.
+
 !pss spthanks - Acknowledgements to contributors.
+
