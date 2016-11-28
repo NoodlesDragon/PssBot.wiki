@@ -1,7 +1,7 @@
 Version 0.01 Alpha
 **!pss help - Shows command list.**
 
-**!pss crew (query) - Shows crew information as queried, case & space sensitive.**
+!pss crew (query) - Shows crew information as queried, case & space sensitive.
 
 **!pss ship (query) - Information about ships - more ideas to be added.**
 
