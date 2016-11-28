@@ -7,4 +7,4 @@ This project is NOT in any way affiliated with Pixel Starships or SavySoda.
 
 The project is under development and we welcome any additional contributions to this project.
 
-- Wils 'NoodlesDragon' 28/11/16 or 11/28/16 for americans.
+-- Wils 'NoodlesDragon' 28/11/16 or 11/28/16 for americans.
