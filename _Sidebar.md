@@ -1,1 +1,1 @@
-Penis
+The project's current version is Alpha 0.01
