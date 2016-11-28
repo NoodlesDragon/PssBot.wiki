@@ -1,7 +1,7 @@
-# Commands List
+## Commands List
 Here are some commands proposed. The general PSS command comes to '!pss'.
 
-## Commands
+### Commands
 !pss help - Shows command list.
 
 
